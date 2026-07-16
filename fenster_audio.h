@@ -18,6 +18,7 @@ struct fenster_audio {
   dispatch_semaphore_t drained;
   dispatch_semaphore_t full;
 };
+
 #elif defined(_WIN32)
 #include <mmsystem.h>
 #include <windows.h>

@@ -1,5 +1,5 @@
 # Fenster
-
+<!-- this is my project -->
 Fenster /ˈfɛnstɐ/ -- a German word for "window".
 
 This library provides the most minimal and highly opinionated way to display a cross-platform 2D canvas. If you remember Borland BGI or drawing things in QBASIC or `INT 10h`- you know what I mean. As a nice bonus you also get cross-platform keyboard/mouse input and audio playback in only a few lines of code.
@@ -75,6 +75,9 @@ struct fenster {
   int mouse;     /* 0 = no buttons pressed, 1 = left button pressed */
 };
 ```
+
+
+<!--  -->
 
 * `int fenster_open(struct fenster *f)` - opens a new app window.
 * `int fenster_loop(struct fenster *f)` - handles system events and refreshes the canvas. Returns negative values when app window is closed.
